@@ -1,8 +1,8 @@
 {
   "manifest_version": 2,
-  "name": "Quiet Player for YouTube",
-  "short_name": "Quiet Player",
-  "version": "1.0.0",
+  "name": "Ghost Player: a clean player for YouTube",
+  "short_name": "Ghost Player",
+  "version": "1.0.1",
   "description": "Plays YouTube videos on a clean page of their own, using YouTube's privacy-enhanced player.",
   "browser_specific_settings": {
     "gecko": {
@@ -23,7 +23,7 @@
     "run_at": "document_start"
   }],
   "browser_action": {
-    "default_title": "Quiet Player: on",
+    "default_title": "Ghost Player: on",
     "default_icon": "icons/on.svg",
     "default_popup": "popup.html"
   }

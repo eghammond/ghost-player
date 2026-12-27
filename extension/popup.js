@@ -7,7 +7,7 @@ function render(state) {
   const active = isActive(state);
   const until = new Date(state.pausedUntil).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
   element("enabled").checked = state.enabled;
-  element("status").textContent = active ? "Videos play in Quiet Player."
+  element("status").textContent = active ? "Videos play in Ghost Player."
     : state.enabled ? `Paused until ${until}.` : "Videos open on YouTube.";
   element("pause").textContent = state.enabled && !active ? "Resume now" : "Pause for 1 hour";
   element("pause").disabled = !state.enabled;

@@ -16,7 +16,7 @@ RESTORE = """SessionStore.setBrowserState(JSON.stringify({ windows: [{ selected:
     url => ({ entries: [{ url, triggeringPrincipal_base64: null }], index: 1 })) }] }))"""
 
 
-class QuietPlayerTest(unittest.TestCase):
+class GhostPlayerTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.firefox = cls.enterClassContext(Firefox())
@@ -173,7 +173,7 @@ class QuietPlayerTest(unittest.TestCase):
         self.set_state(enabled=False)
         self.firefox.reset()
         self.add_link(f"https://youtu.be/{A}")
-        self.choose_from_menu("Open in Quiet Player")
+        self.choose_from_menu("Open in Ghost Player")
         self.assertEqual(self.firefox.tabs()[0], HOME)
         self.assertPlayer(1, A)
 

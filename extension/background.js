@@ -12,7 +12,7 @@ function applyState(newState) {
   const active = isActive(state);
   browser.browserAction.setIcon({ path: `icons/${active ? "on" : "off"}.svg` });
   const label = active ? "on" : state.enabled ? "paused" : "off";
-  browser.browserAction.setTitle({ title: `Quiet Player: ${label}` });
+  browser.browserAction.setTitle({ title: `Ghost Player: ${label}` });
   // Refresh the button when a pause runs out.
   if (label === "paused") browser.alarms.create("resume", { when: state.pausedUntil });
   else browser.alarms.clear("resume");
@@ -43,7 +43,7 @@ browser.webRequest.onBeforeRequest.addListener(async (request) => {
 browser.webRequest.onBeforeSendHeaders.addListener((request) => {
   if (!request.documentUrl?.startsWith(PLAYER)) return {};
   const requestHeaders = request.requestHeaders.filter((header) => header.name.toLowerCase() !== "referer");
-  requestHeaders.push({ name: "Referer", value: "https://quiet-player.example/" });
+  requestHeaders.push({ name: "Referer", value: "https://ghost-player.example/" });
   return { requestHeaders };
 }, { urls: ["https://www.youtube-nocookie.com/embed/*"], types: ["sub_frame"] }, ["blocking", "requestHeaders"]);
 
@@ -56,13 +56,13 @@ const VIDEO_PAGES = ["watch*", "shorts/*", "live/*"].flatMap((path) =>
   ["*://youtube.com/", "*://www.youtube.com/", "*://m.youtube.com/"].map((site) => site + path));
 const VIDEO_LINKS = [...VIDEO_PAGES, "*://youtu.be/*"];
 browser.menus.create({
-  id: "player", title: "Open in Quiet Player", contexts: ["link"], targetUrlPatterns: VIDEO_LINKS,
+  id: "player", title: "Open in Ghost Player", contexts: ["link"], targetUrlPatterns: VIDEO_LINKS,
 });
 browser.menus.create({
   id: "youtube", title: "Open on YouTube Instead", contexts: ["link"], targetUrlPatterns: VIDEO_LINKS,
 });
 browser.menus.create({
-  id: "player-page", title: "Open This Video in Quiet Player", contexts: ["page", "video"],
+  id: "player-page", title: "Open This Video in Ghost Player", contexts: ["page", "video"],
   documentUrlPatterns: VIDEO_PAGES,
 });
 

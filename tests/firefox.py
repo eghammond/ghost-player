@@ -27,7 +27,7 @@ class Firefox:
         self.extension = extension
 
     def __enter__(self):
-        self.dir = tempfile.mkdtemp(prefix="quiet-player-test-")
+        self.dir = tempfile.mkdtemp(prefix="ghost-player-test-")
         self.process = None
         try:
             self._start()

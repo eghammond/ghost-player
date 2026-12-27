@@ -1,4 +1,4 @@
-# Quiet Player: design
+# Ghost Player: design
 
 **Why:** a clean way to watch YouTube videos that anyone can add to Firefox. It is the simpler sibling of Open in
 Duck Player, which needs a Mac, the DuckDuckGo browser and a helper program.
