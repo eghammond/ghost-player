@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<title>Quiet Player</title>
+<style>
+  body { font: menu; font-size: 14px; width: 260px; margin: 0; padding: 14px; box-sizing: border-box; }
+  label { display: flex; justify-content: space-between; align-items: center; font-weight: 600; }
+  input { accent-color: #4b4a8c; width: 16px; height: 16px; margin: 0; }
+  p { margin: 6px 0 12px; }
+  button { font: inherit; width: 100%; padding: 6px; }
+</style>
+<label>Play videos in Quiet Player <input type="checkbox" id="enabled"></label>
+<p id="status" role="status"></p>
+<button id="pause"></button>
+<script src="state.js"></script>
+<script src="popup.js"></script>
+</html>

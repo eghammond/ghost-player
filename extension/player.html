@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<meta name="color-scheme" content="dark">
+<title>Quiet Player</title>
+<link rel="icon" href="icons/on.svg">
+<link rel="stylesheet" href="player.css">
+<main>
+  <iframe id="player" title="Video" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+  <div id="problem" role="alert" hidden><p id="message"></p><div class="buttons"><button id="retry">Try again</button></div></div>
+  <footer>
+    <div id="about"><h1 id="title"></h1><p id="author"></p></div>
+    <div class="buttons"><button id="copy">Copy link</button><button id="watch">Watch on YouTube</button></div>
+  </footer>
+</main>
+<script src="video.js"></script>
+<script src="player.js"></script>
+</html>
