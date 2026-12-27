@@ -2,7 +2,7 @@
   "manifest_version": 2,
   "name": "Ghost Player: a clean player for YouTube",
   "short_name": "Ghost Player",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "Plays YouTube videos on a clean page of their own, using YouTube's privacy-enhanced player.",
   "browser_specific_settings": {
     "gecko": {

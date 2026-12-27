@@ -4,7 +4,9 @@ A Firefox extension that plays YouTube videos on a clean page of their own: no c
 recommendations around them. It uses YouTube's own privacy-enhanced embedded player, so there is no other
 service involved and nothing else to install.
 
-Not made by or affiliated with YouTube, Google or Mozilla.
+**[Get it for Firefox](https://addons.mozilla.org/firefox/addon/%7B5a606138-8102-47e1-ab0a-792dd354b966%7D/)** (desktop, version 140 or later)
+
+![A video playing in Ghost Player, with its title, a Copy link button and a Watch on YouTube button](docs/screenshots/player.png)
 
 ## Use
 
@@ -24,15 +26,12 @@ reload or that Firefox restores stay on YouTube.
 - It depends on YouTube continuing to allow embedded playback.
 - Don't run it alongside another extension that redirects YouTube videos.
 
-## Develop
+## Help out
 
-Load `extension/manifest.json` from `about:debugging#/runtime/this-firefox`, and click **Reload** there after
-changes.
+Found a problem? [Open an issue](https://github.com/eghammond/ghost-player/issues). To change the code, see
+[CONTRIBUTING.md](CONTRIBUTING.md).
 
-- `node --test tests/*.test.js` checks link matching.
-- `python3 tests/test_firefox.py` runs the extension in a throwaway Firefox. It takes a few minutes, needs a Mac,
-  internet and Python 3.11 or later, and leaves your own Firefox alone.
-- [docs/checklist.md](docs/checklist.md) covers what the automated tests can't.
-- `./package.sh` builds the zip for Mozilla. Raise `version` in the manifest first.
+[Privacy](PRIVACY.md) · [Design](docs/design.md) · [MIT License](LICENSE)
 
-[Privacy](PRIVACY.md) · [MIT License](LICENSE)
+Not made by or affiliated with YouTube, Google or Mozilla. The screenshot shows
+[Big Buck Bunny](https://peach.blender.org/), © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).

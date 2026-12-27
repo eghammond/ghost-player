@@ -1,7 +1,7 @@
 # Ghost Player: design
 
-**Why:** a clean way to watch YouTube videos that anyone can add to Firefox. It is the simpler sibling of Open in
-Duck Player, which needs a Mac, the DuckDuckGo browser and a helper program.
+**Why:** a clean way to watch YouTube videos that anyone can add to Firefox, with no other
+app or service.
 
 **How it works**
 - The background script cancels top-level video navigations and opens `player.html` in the same tab.
@@ -17,5 +17,5 @@ Duck Player, which needs a Mac, the DuckDuckGo browser and a helper program.
 one minute. Both worked in a normal Firefox on 27 December 2026. The likely cause is YouTube limiting automated
 browsers. The tests do not try to hide from that; long playback is checked by hand.
 
-**Decide before a public listing:** whether Mozilla wants a data declaration. The manifest says none, because the
-video ID only goes to YouTube, where the user was already heading.
+**Data declaration:** the manifest says none, because the video ID only goes to YouTube, where the user was already
+heading. The notes to Mozilla's reviewers say so and ask them to name a category if they disagree.

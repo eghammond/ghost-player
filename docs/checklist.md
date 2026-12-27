@@ -9,4 +9,4 @@ Turn off any other extension that redirects YouTube first.
 - [ ] Play a recent video from a large channel all the way through. Note any ads.
 - [ ] Play a Short and a live stream.
 - [ ] It works in a private window, if allowed there in about:addons.
-- [ ] Try it on Windows and Linux before a public listing.
+- [ ] It works on Windows and Linux.
