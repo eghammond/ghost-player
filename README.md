@@ -4,7 +4,8 @@ A Firefox extension that plays YouTube videos on a clean page of their own: no c
 recommendations around them. It uses YouTube's own privacy-enhanced embedded player, so there is no other
 service involved and nothing else to install.
 
-**[Get it for Firefox](https://addons.mozilla.org/firefox/addon/%7B5a606138-8102-47e1-ab0a-792dd354b966%7D/)** (desktop, version 140 or later)
+**Coming to the Firefox store:** it's waiting for Mozilla's review. Until then, you can
+[run it from the source](CONTRIBUTING.md#run-it) in desktop Firefox 140 or later.
 
 ![A video playing in Ghost Player, with its title, a Copy link button and a Watch on YouTube button](docs/screenshots/player.png)
 
