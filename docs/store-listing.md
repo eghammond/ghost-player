@@ -1,17 +1,17 @@
 # Store listing for addons.mozilla.org
 
-Copy each block into the field of the same name.
+The text used on the [live listing](https://addons.mozilla.org/firefox/addon/ghost-player-for-youtube/).
 
 ## Name
 
 ```
-Ghost Player: a clean player for YouTube
+Ghost Player for YouTube
 ```
 
 ## Summary
 
 ```
-Plays YouTube videos on a clean page of their own, with no comments, sidebar or recommendations around them. Uses YouTube's privacy-enhanced player. Turn it off or pause it any time.
+Plays YouTube videos on a clean page of their own, using YouTube's privacy-enhanced player.
 ```
 
 ## Description
